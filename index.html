@@ -271,7 +271,7 @@ sound:'Дыбыс',rules:'Ойын ережелері',minutes:'мин',sec:'с'
 syntaxHelp:'Мысалдар: 2x+1, x^2-3, -(x+1)^2+4, 2sin(x), 2^x, log2(x), sqrt(x), |x-2|',
 lostLevel:'Бұл деңгейді өту үшін қарсыластың барлық сарбазын жою керек.',
 switchUser:'Ауыстыру',resultsSaved:'Нәтиже сақталды',deleteStudent:'Өшіру',never:'—',
-e_same:'Нысана бастапқы графикпен бірдей. Ашық параметрлердің мәнін өзгертіңіз.',stage_s:'Үйрену кезеңі',stage_p:'Қолдану кезеңі',stage_b:'Шығармашылық кезең',
+e_same:'Нысана бастапқы графикпен бірдей. Ашық параметрлердің мәнін өзгертіңіз.',onlineBattle:'Онлайн шайқас (екі телефон)',duelCreate:'Ойын ашу',duelJoin:'Кодпен қосылу',duelShare:'Бұл кодты досыңа айт. Ол өз телефонында «Онлайн шайқас → Кодпен қосылу» арқылы кіреді.',duelWait:'Қарсыласты күтіп жатырмыз...',duelCode:'Ойын коды',duelNotFound:'Ойын табылмады немесе басталып кеткен',oppTurn:'{name} атып жатыр...',oppShot:'{name}: y = {f}',oppLeft:'Қарсылас ойыннан шықты',d_online:'Онлайн шайқас',stage_s:'Үйрену кезеңі',stage_p:'Қолдану кезеңі',stage_b:'Шығармашылық кезең',
 taskS:'Тапсырма: {p} параметрлерін өзгертіп, көк графикті күлгін нысанаға дәл келтір.',taskS1:'Тапсырма: {p} параметрін өзгертіп, көк графикті күлгін нысанаға дәл келтір.',
 taskP:'Тапсырма: барлық жұлдыздан өтетін функцияның формуласын жаз.',taskB:'Тапсырма: сарбазыңды таңда да, қарсыласқа тиетін функцияны жаз.',
 timeUp:'Уақыт бітті! Деңгей қайта басталды. Енді ең көбі {n}★ аласың.',timeUpB:'Уақыт бітті, кезек қарсыласқа өтті.',
@@ -345,7 +345,7 @@ sound:'Звук',rules:'Правила игры',minutes:'мин',sec:'с',total
 syntaxHelp:'Примеры: 2x+1, x^2-3, -(x+1)^2+4, 2sin(x), 2^x, log2(x), sqrt(x), |x-2|',
 lostLevel:'Чтобы пройти уровень, уничтожь всех солдат соперника.',
 switchUser:'Сменить',resultsSaved:'Результат сохранён',deleteStudent:'Удалить',never:'—',
-e_same:'Цель совпадает с начальным графиком. Измените значения открытых параметров.',stage_s:'Этап обучения',stage_p:'Этап применения',stage_b:'Творческий этап',
+e_same:'Цель совпадает с начальным графиком. Измените значения открытых параметров.',onlineBattle:'Онлайн-битва (два телефона)',duelCreate:'Создать игру',duelJoin:'Войти по коду',duelShare:'Скажи этот код другу. Он входит на своём телефоне через «Онлайн-битва → Войти по коду».',duelWait:'Ждём соперника...',duelCode:'Код игры',duelNotFound:'Игра не найдена или уже началась',oppTurn:'{name} стреляет...',oppShot:'{name}: y = {f}',oppLeft:'Соперник вышел из игры',d_online:'Онлайн-битва',stage_s:'Этап обучения',stage_p:'Этап применения',stage_b:'Творческий этап',
 taskS:'Задание: меняя параметры {p}, совмести голубой график с фиолетовой целью.',taskS1:'Задание: меняя параметр {p}, совмести голубой график с фиолетовой целью.',
 taskP:'Задание: напиши формулу функции, проходящей через все звёзды.',taskB:'Задание: выбери солдата и напиши функцию, которая попадёт в соперника.',
 timeUp:'Время вышло! Уровень начат заново. Теперь максимум {n}★.',timeUpB:'Время вышло, ход переходит сопернику.',
@@ -419,7 +419,7 @@ sound:'Sound',rules:'Game rules',minutes:'min',sec:'s',total:'Total',score:'Scor
 syntaxHelp:'Examples: 2x+1, x^2-3, -(x+1)^2+4, 2sin(x), 2^x, log2(x), sqrt(x), |x-2|',
 lostLevel:"To pass this level, destroy all of the opponent's soldiers.",
 switchUser:'Switch',resultsSaved:'Result saved',deleteStudent:'Delete',never:'—',
-e_same:'The target equals the starting graph. Change the values of the open parameters.',stage_s:'Learning stage',stage_p:'Practice stage',stage_b:'Creative stage',
+e_same:'The target equals the starting graph. Change the values of the open parameters.',onlineBattle:'Online battle (two phones)',duelCreate:'Create game',duelJoin:'Join with code',duelShare:'Tell this code to your friend. They join on their phone via “Online battle → Join with code”.',duelWait:'Waiting for the opponent...',duelCode:'Game code',duelNotFound:'Game not found or already started',oppTurn:'{name} is shooting...',oppShot:'{name}: y = {f}',oppLeft:'Your opponent left the game',d_online:'Online battle',stage_s:'Learning stage',stage_p:'Practice stage',stage_b:'Creative stage',
 taskS:'Task: change the parameters {p} so the blue graph matches the purple target.',taskS1:'Task: change the parameter {p} so the blue graph matches the purple target.',
 taskP:'Task: write a formula for a function that passes through all the stars.',taskB:'Task: pick your soldier and write a function that hits the opponent.',
 timeUp:'Time is up! The level restarted. Now at most {n}★.',timeUpB:'Time is up, the turn passes to the opponent.',
@@ -764,11 +764,15 @@ function renderBattleMenu(){const el=$('#scr-bmenu'),M=MODES.b,P=prof();
      <div style="font-weight:800">🤖 ${T('vsBot')}</div>
      <div style="display:flex;gap:8px;flex-wrap:wrap">${['e','m','h'].map(d=>`<button class="btn small" data-d="${d}">${T('d_'+d)}</button>`).join('')}</div>
      <button class="btn pink" id="bm-pvp">👥 ${T('twoPlayers')}</button>
+     <div style="font-weight:800;margin-top:6px">🌐 ${T('onlineBattle')}</div>
+     <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn small primary" id="bm-oc">➕ ${T('duelCreate')}</button><button class="btn small" id="bm-oj">🔑 ${T('duelJoin')}</button></div>
     </div></div></div>`;
   el.querySelector('[data-back]').onclick=()=>{sfx.click();goHome()};
   el.querySelectorAll('.tile').forEach(b=>b.onclick=()=>{sfx.click();startLevel('b',M.list[+b.dataset.i])});
   el.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{sfx.click();startBattle({opp:'bot',diff:b.dataset.d})});
   el.querySelector('#bm-rules').onclick=()=>{sfx.click();showRules('b')};
+  el.querySelector('#bm-oc').onclick=()=>{sfx.click();duelCreate()};
+  el.querySelector('#bm-oj').onclick=()=>{sfx.click();duelJoinDialog()};
   el.querySelector('#bm-pvp').onclick=()=>{sfx.click();startBattle({opp:'pvp'})};
   show('scr-bmenu')}
 /* =================== RULES =================== */
@@ -794,7 +798,7 @@ kk:{title:'Ойын ережелері',goal:'Мақсат',act:'Не істеу
    'Алаңның жоғарғы мен төменгі шекарасы жоқ: оқ аспанға ұшып, қайта түсе алады.',
    'Функцияның үзілісі (асимптотасы) болса, мысалы tg x, ctg x, 1/x, әр үзіліссіз аралықтан бөлек оқ ұшады, ең көбі 3 оқ.',
    'Бонустар түзу сызықпен жетпейтін жерде тұрады. 🛡 Қалқан сарбазыңды бір оқтан қорғайды. 💥 Тесіп өтетін оқ: келесі оқың бір кедергіден өтеді.',
-   'Функция сарбаз нүктесінде анықталмаса (мысалы, x₀ < 0 кезде log2(x)), ату болмайды. Басқа формула жазасың.'],
+   'Функция сарбаз нүктесінде анықталмаса (мысалы, x₀ < 0 кезде log2(x)), ату болмайды. Басқа формула жазасың.','🌐 Онлайн шайқаста екі оқушы өз телефонынан ойнайды: біреуі ойын ашып кодын айтады, екіншісі сол кодпен қосылады.'],
   chk:'Оқ жолындағы әр сарбазға тиеді, өз командаңдағы сарбазға да! Оқ кедергіге соғылса (кедергіде шұңқыр қалады), алаңның сол не оң шетіне жетсе немесе функция анықталмаса тоқтайды.',
   end:'Бір команданың сарбаздары түгел жойылғанда ойын аяқталады. ⏳ Мұғалім уақыт қойса, уақыт әр атуға беріледі. Үлгермесең, кезек қарсыласқа өтеді.',
   sc:'Жорықта: ешбір сарбаз жоғалмаса — 3★, біреуі жоғалса — 2★. Жеңілсең, деңгей өтілмейді.'}},
@@ -819,7 +823,7 @@ ru:{title:'Правила игры',goal:'Цель',act:'Что можно де�
    'У поля нет верхней и нижней границы: выстрел может улететь в небо и вернуться.',
    'Если у функции есть разрывы (асимптоты), например tg x, ctg x, 1/x, из каждого промежутка непрерывности летит отдельный выстрел, не больше 3.',
    'Бонусы стоят там, куда не попасть прямой. 🛡 Щит защищает солдата от одного выстрела. 💥 Пробивающий выстрел: следующий выстрел пройдёт сквозь одно препятствие.',
-   'Если функция не определена в точке солдата (например, log2(x) при x₀ < 0), выстрела не будет. Напиши другую формулу.'],
+   'Если функция не определена в точке солдата (например, log2(x) при x₀ < 0), выстрела не будет. Напиши другую формулу.','🌐 В онлайн-битве двое играют каждый со своего телефона: один создаёт игру и называет код, второй входит по этому коду.'],
   chk:'Выстрел поражает каждого солдата на своём пути, в том числе своего! Он останавливается, если врезался в препятствие (остаётся воронка), достиг левого или правого края поля или функция не определена.',
   end:'Игра заканчивается, когда у одной из команд не осталось солдат. ⏳ Если учитель задал время, оно даётся на каждый ход. Не успел — ход переходит сопернику.',
   sc:'В кампании: без потерь — 3★, потерян один солдат — 2★. При поражении уровень не пройден.'}},
@@ -844,7 +848,7 @@ en:{title:'Game rules',goal:'Goal',act:'What you can do',chk:'How the answer is 
    'The field has no top or bottom edge: a shot can fly up into the sky and come back down.',
    'If the function has breaks (asymptotes), e.g. tg x, ctg x, 1/x, a separate shot flies from each continuous piece, up to 3.',
    'Bonuses sit where a straight line cannot reach. 🛡 Shield protects your soldier from one shot. 💥 Piercing shot: your next shot passes through one obstacle.',
-   'If the function is undefined at the soldier’s point (e.g. log2(x) with x₀ < 0), nothing is fired. Write another formula.'],
+   'If the function is undefined at the soldier’s point (e.g. log2(x) with x₀ < 0), nothing is fired. Write another formula.','🌐 In an online battle each student plays on their own phone: one creates a game and shares the code, the other joins with it.'],
   chk:'The shot hits every soldier on its path, including your own! It stops when it hits an obstacle (leaving a crater), reaches the left or right edge, or the function is undefined.',
   end:'The game ends when one team has no soldiers left. ⏳ If the teacher set a time limit, it applies to each turn. If you run out, the turn passes to the opponent.',
   sc:'Campaign: no losses — 3★, one soldier lost — 2★. If you lose, the level is not passed.'}}};
@@ -865,7 +869,7 @@ function showRules(m,startTabs){let cur=m;
 function rulesFirstTime(m){const k='fg_rules_'+m;if(!LS.get(k,false)){LS.set(k,true);setTimeout(()=>{if(!G||!G.closed)showRules(m)},250)}}
 /* =================== GAME CORE =================== */
 let G=null,plane=null,RO=null,raf=0,tick=0;
-function stopGame(){if(!G)return;G.closed=true;cancelAnimationFrame(raf);clearInterval(tick);if(RO){RO.disconnect();RO=null}}
+function stopGame(){if(!G)return;G.closed=true;if(G.es){try{G.es.close()}catch(e){}G.es=null}cancelAnimationFrame(raf);clearInterval(tick);if(RO){RO.disconnect();RO=null}}
 function elapsed(){return (performance.now()-G.t0)/1000}
 function sliderFn(fam,P){return FAM[fam].f(P)}
 function prettySlider(fam,P){return 'y = '+FAM[fam].pr(P)}
@@ -947,6 +951,7 @@ function startLevel(m,def,opts={}){
   pushLive(lv.custom?'c':lv.id);
   loop()}
 function leaveLevel(){sfx.click();if(G&&!G.done&&!G.test&&G.attempts+G.timeouts>0&&G.mode!=='battle'){commit(G.lv.id,runData(false,0))}
+  if(G&&G.mode==='battle'&&G.opp==='online'&&!G.done)FB.req(G.cfg.db,'rooms/'+G.cfg.code+'/meta/left','PUT',G.me).catch(()=>{});
   if(G&&G.mode==='battle'&&!G.done&&G.hist&&G.hist.s.length)saveBattleHist(-1);
   if(G&&G.mode==='battle'&&G.camp&&!G.done&&G.shots>0)commit(G.camp.id,{time:elapsed(),attempts:G.shots,done:false,stars:0,hint:false,formulas:G.formulas});
   const g=G;stopGame();pushLive('');
@@ -988,7 +993,7 @@ function showResult({stars,time,attempts,title,win=true,extra=''}){const g=G;
     ${stars!=null?`<div class="bigstars">${[0,1,2].map(i=>`<span data-s="${i}">★</span>`).join('')}</div>`:''}
     <div class="stats"><span class="chip">⏱ ${fmtTime(time)}</span>${attempts!=null?`<span class="chip">${T('attempts')}: ${attempts}</span>`:''}</div>${extra}
     <div class="mbtns">${g.test?`<button class="btn primary" data-a="editor">${T('e_backEditor')}</button>`:
-      `<button class="btn ghost" data-a="menu">☰ ${T('levels')}</button><button class="btn" data-a="replay">↻ ${T('replay')}</button>
+      `<button class="btn ghost" data-a="menu">☰ ${T('levels')}</button>${g.opp==='online'?'':`<button class="btn" data-a="replay">↻ ${T('replay')}</button>`}
       ${nx&&win?`<button class="btn primary" data-a="next">${T('next')} →</button>`:''}`}</div>`);
   b.dataset.lock='1';
   if(stars!=null)b.querySelectorAll('[data-s]').forEach((s,i)=>{if(i<stars)setTimeout(()=>{s.classList.add('on');sfx.star()},350+i*300)});
@@ -1057,15 +1062,15 @@ function fnType(src,f){const s=normalize(src);
   const d1=df(v),d2=df(d1),d3=df(d2),d4=df(d3);if(z(d1)||z(d2))return'lin';if(z(d3))return'quad';if(z(d4))return'cubic';return'other'}
 function startBattle(cfg){stopGame();
   if(cfg.opp==='pvp'&&!cfg.n2){askP2(n=>startBattle({...cfg,n2:n}));return}
-  const camp=cfg.camp||null,seed=camp?camp.seed:Math.floor(Math.random()*1e9),nObs=camp?camp.obs:3+Math.floor(Math.random()*4);
+  const camp=cfg.camp||null,on=cfg.opp==='online',seed=camp?camp.seed:cfg.seed!=null?cfg.seed:Math.floor(Math.random()*1e9),nObs=camp?camp.obs:cfg.nObs||3+Math.floor(Math.random()*4);
   const B=genMap(seed,nObs);
   G={mode:'battle',cfg,camp,opp:cfg.opp,diff:cfg.diff,B,turn:0,ti:[0,0],sel:[null,null],busy:false,shots:0,hits:0,attempts:0,formulas:[],
-     t0:performance.now(),done:false,closed:false,anim:null,trails:[],parts:[],asym:[],asymT:0,test:false,turns:0,tl:limitFor('b'),
-     names:cfg.opp==='pvp'?[prof().name||T('player')+' 1',cfg.n2]:[prof().name||T('you'),T('bot')+' · '+T('d_'+cfg.diff)],
-     hist:{t:Date.now(),k:camp?camp.id:(cfg.opp==='pvp'?'pvp':cfg.diff),n2:cfg.opp==='pvp'?cfg.n2:undefined,s:[]}};
+     t0:performance.now(),done:false,closed:false,anim:null,trails:[],parts:[],asym:[],asymT:0,test:false,turns:0,tl:on?(+cfg.tb||0):limitFor('b'),seed,me:on?cfg.me:0,shotN:0,remote:null,es:null,
+     names:cfg.opp==='pvp'?[prof().name||T('player')+' 1',cfg.n2]:on?(cfg.me===0?[prof().name,cfg.opName]:[cfg.opName,prof().name]):[prof().name||T('you'),T('bot')+' · '+T('d_'+cfg.diff)],
+     hist:{t:Date.now(),k:camp?camp.id:(cfg.opp==='pvp'?'pvp':on?'online':cfg.diff),n2:cfg.opp==='pvp'?cfg.n2:on?cfg.opName:undefined,s:[]}};
   const el=$('#scr-game');
   el.innerHTML=`<div class="ghdr"><button class="btn ghost small" id="g-back">←</button><span class="ttl">${camp?T('campaign')+' · '+(BATTLE_LEVELS.indexOf(camp)+1):T('modeBattle')}</span>
-    <span class="chip">${cfg.opp==='pvp'?'👥':'🤖 '+T('d_'+cfg.diff)}</span><div class="spacer"></div>${timerHTML()}<span class="chip">⏱ <b id="g-time">0:00</b></span><button class="iconbtn" id="g-rules" title="${T('rules')}">?</button></div>
+    <span class="chip">${cfg.opp==='pvp'?'👥':on?'🌐 '+esc(cfg.code):'🤖 '+T('d_'+cfg.diff)}</span><div class="spacer"></div>${timerHTML()}<span class="chip">⏱ <b id="g-time">0:00</b></span><button class="iconbtn" id="g-rules" title="${T('rules')}">?</button></div>
    <div class="task">🎯 ${esc(T('taskB'))}</div>
    <div class="cwrap" id="g-cw"><canvas id="g-cv"></canvas></div>
    <div class="gpanel"><div class="teamline" id="g-teams"></div><div class="sols" id="g-sols"></div>
@@ -1084,12 +1089,13 @@ function startBattle(cfg){stopGame();
   tick=setInterval(()=>{const t=$('#g-time');if(t&&!G.done)t.textContent=fmtTime(elapsed());tickTimer()},250);
   if(LS.get('fg_rules_b',false))toast(T('battleRule'),4200);rulesFirstTime('b');
   pushLive(camp?camp.id:'b');
+  if(on)duelListen();
   beginTurn();loop()}
 function askP2(cb){const b=modal(`<h2 style="margin-bottom:12px">👥 ${T('twoPlayers')}</h2><label class="field">${T('p2name')}<input class="inp" id="p2-n" maxlength="40" autocomplete="off"></label>
   <div class="mbtns"><button class="btn ghost" id="p2-x">${T('back')}</button><button class="btn primary" id="p2-ok">${T('start')}</button></div>`);
   const i=b.querySelector('#p2-n');setTimeout(()=>i.focus(),50);const ok=()=>{const n=i.value.trim();if(!n){toast(T('needName'));return}closeModal();cb(n)};
   b.querySelector('#p2-ok').onclick=ok;i.addEventListener('keydown',e=>{if(e.key==='Enter')ok()});b.querySelector('#p2-x').onclick=()=>{closeModal();renderBattleMenu()}}
-function isHumanTurn(){return G&&G.mode==='battle'&&(G.opp==='pvp'||G.turn===0)}
+function isHumanTurn(){return G&&G.mode==='battle'&&(G.opp==='pvp'||(G.opp==='online'?G.turn===G.me:G.turn===0))}
 function shooter(){const al=G.B.soldiers.filter(s=>s.alive&&s.team===G.turn);const s=G.sel[G.turn];return s&&s.alive&&s.team===G.turn?s:al[G.ti[G.turn]%al.length]}
 function teamsLine(){const B=G.B,c=['#3cf0ff','#ff9a3c'];
   $('#g-teams').innerHTML=[0,1].map(t=>`<span style="color:${c[t]};${G.turn===t?'text-shadow:0 0 10px '+c[t]:'opacity:.6'}">${G.turn===t?'▶ ':''}${esc(G.names[t])} ${B.soldiers.filter(s=>s.team===t).map(s=>`<span class="dot" style="background:${s.alive?c[t]:'transparent'};border:1.5px solid ${c[t]}"></span>${s.shield&&s.alive?'🛡':''}`).join('')}${B.pierce[t]?' 💥':''}</span>`).join('<span class="muted">vs</span>');
@@ -1100,7 +1106,8 @@ function teamsLine(){const B=G.B,c=['#3cf0ff','#ff9a3c'];
   so.querySelectorAll('[data-sol]').forEach(b=>b.onclick=()=>{G.sel[G.turn]=al.find(s=>s.idx===+b.dataset.sol);sfx.click();teamsLine()})}
 function beginTurn(){G.sel[G.turn]=null;const al=G.B.soldiers.filter(s=>s.alive&&s.team===G.turn);G.sel[G.turn]=al[G.ti[G.turn]%al.length];
   teamsLine();const bot=!isHumanTurn(),inp=$('#g-in'),fb=$('#g-fire');inp.disabled=bot;fb.disabled=bot;armTimer();
-  if(bot){setMsg(T('botThinking'),'info');inp.value='';setTimeout(botTurn,900)}
+  if(bot&&G.opp==='online'){setMsg(T('oppTurn',{name:G.names[G.turn]}),'info');inp.value='';duelPump()}
+  else if(bot){setMsg(T('botThinking'),'info');inp.value='';setTimeout(botTurn,900)}
   else{setMsg(T('yourTurn',{name:G.names[G.turn]}),'info');if(G.opp==='pvp')inp.value='';inp.focus({preventScroll:true})}}
 function player(){return G.opp==='pvp'?G.turn:0}
 function recShot(sh,src,f,res,bon){if(!isHumanTurn())return;G.hist.s.push([player(),sh?sh.idx:0,String(src).slice(0,30),f?fnType(src,f):'',res,bon||''])}
@@ -1109,12 +1116,13 @@ function fire(){if(G.busy||G.done||!isHumanTurn())return;const inp=$('#g-in'),sr
   const sh=shooter(),res=simulate(f,sh,G.B,G.B.pierce[sh.team]);
   if(res.err){setMsg(T('undefinedAt',{x:fmtN(sh.x)}),'bad');sfx.bad();recShot(sh,src,f,'u');if(G.turn===0)addFormula(false,src);return}
   if(G.B.pierce[sh.team])G.B.pierce[sh.team]=false;
-  if(G.turn===0)G.shots++;
-  launch(sh,res,src,f)}
-function launch(sh,res,src,f){G.busy=true;$('#g-fire').disabled=true;teamsLine();sfx.shoot();
+  if(G.opp!=='pvp'||G.turn===0)G.shots++;
+  let st=null;if(G.opp==='online'){st=finalState(sh,res);duelSend(G.shotN,{p:G.me,sol:sh.idx,f:String(src).slice(0,80),st});G.shotN++}
+  launch(sh,res,src,f,st)}
+function launch(sh,res,src,f,st){G.busy=true;$('#g-fire').disabled=true;teamsLine();sfx.shoot();
   G.asym=res.asym.slice(0,6);G.asymT=performance.now();
   if(res.bullets.length>1)setMsg(T('multiShot',{n:res.bullets.length}),'info');
-  G.anim={sh,res,i:0,src,f,color:sh.team===0?'#3cf0ff':'#ff9a3c',human:isHumanTurn(),bon:''}}
+  G.anim={sh,res,i:0,src,f,color:sh.team===0?'#3cf0ff':'#ff9a3c',human:isHumanTurn(),bon:'',st:st||null}}
 function burst(x,y,col,n=26){for(let i=0;i<n;i++){const a=Math.random()*6.283,v=.04+Math.random()*.14;G.parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c:col})}}
 function stepAnim(){const A=G.anim;if(!A)return;const B=G.B,bl=A.res.bullets,len=Math.max(...bl.map(b=>b.pts.length)),prevI=A.i;A.i=Math.min(len-1,A.i+9);
   for(const b of bl){
@@ -1124,26 +1132,29 @@ function stepAnim(){const A=G.anim;if(!A)return;const B=G.B,bl=A.res.bullets,len
       if(q.b.t==='S'){if(A.sh.alive)A.sh.shield=true;toast(T('bonusS'))}else{B.pierce[A.sh.team]=true;toast(T('bonusP'))}teamsLine()}}
   if(A.i>=len-1){for(const b of bl){const last=b.pts[b.pts.length-1];if(b.hole){B.holes.push(b.hole);burst(last[0],last[1],'#b98bff',22);sfx.boom()}
       G.trails.push({pts:b.pts,c:A.color,t:performance.now()})}
-    G.anim=null;const all=bl.flatMap(b=>b.kills),ek=all.filter(k=>k.s.team!==A.sh.team).length,fk=all.length-ek;
-    if(A.sh.team===0&&G.opp==='bot')G.hits+=ek;
+    G.anim=null;if(A.st){applyState(B,A.st);teamsLine()}const all=bl.flatMap(b=>b.kills),ek=all.filter(k=>k.s.team!==A.sh.team).length,fk=all.length-ek;
+    if(A.human&&G.opp!=='pvp')G.hits+=ek;
     const rc=ek?'h':fk?'f':bl.some(b=>b.shield)?'s':bl.some(b=>b.end==='obs')?'o':'m';
     if(A.human){G.hist.s.push([player(),A.sh.idx,String(A.src).slice(0,30),fnType(A.src,A.f),rc,A.bon]);
       if(G.turn===0||G.opp==='pvp')addFormula(ek>0,(G.opp==='pvp'?'P'+(G.turn+1)+': ':'')+A.src)}
     if(ek)setMsg(T('hitMsg'),'good');else if(rc==='s')setMsg(T('shieldMsg'),'info');else setMsg(rc==='o'?T('obsMsg'):T('missMsg'),'bad');
     setTimeout(endTurn,850)}}
 function battleTimeout(){if(!isHumanTurn()||G.busy)return;const sh=shooter();G.hist.s.push([player(),sh?sh.idx:0,'','','t','']);
+  if(G.opp==='online'){duelSend(G.shotN,{p:G.me,to:1});G.shotN++}
   sfx.bad();setMsg('⏳ '+T('timeUpB'),'bad');toast('⏳ '+T('timeUpB'));G.busy=true;setTimeout(()=>{G.busy=false;nextTurn()},700)}
 function endTurn(){const B=G.B;if(G.closed)return;G.busy=false;
   const alive=t=>B.soldiers.some(s=>s.alive&&s.team===t);
   if(!alive(0)||!alive(1)){battleOver(alive(0)?0:1);return}
   nextTurn()}
 function nextTurn(){if(G.closed||G.done)return;const B=G.B;G.ti[G.turn]++;G.turn=1-G.turn;G.turns++;
-  if(G.turns%4===0&&B.bonus.length<2){const b=placeBonus(B);if(b)B.bonus.push(b)}
+  if(G.opp!=='online'&&G.turns%4===0&&B.bonus.length<2){const b=placeBonus(B,mulberry32((G.seed|0)+G.turns));if(b)B.bonus.push(b)}
   $('#g-fire').disabled=false;beginTurn()}
 function saveBattleHist(winner){const P=prof();if(!P||!G.hist)return;const h=G.hist;h.w=winner;h.d=Math.round(elapsed());
   P.bh=(P.bh||[]).concat([h]).slice(-20);G.hist=null;saveDB()}
 function battleOver(winner){G.done=true;const time=elapsed(),P=prof(),bs=P.bs;
-  const lost=G.B.soldiers.filter(s=>s.team===0&&!s.alive).length;saveBattleHist(winner);
+  const lost=G.B.soldiers.filter(s=>s.team===0&&!s.alive).length;saveBattleHist(G.opp==='online'?(winner===G.me?0:1):winner);
+  if(G.opp==='online'){bs.og=(bs.og||0)+1;if(winner===G.me)bs.ow=(bs.ow||0)+1;saveDB();scheduleSync();if(G.me===0)FB.req(G.cfg.db,'rooms/'+G.cfg.code+'/meta/state','PUT','over').catch(()=>{});
+    if(winner===G.me)sfx.win();else sfx.lose();showResult({stars:null,time,attempts:G.shots,title:winner===G.me?T('win'):T('lose'),win:winner===G.me});return}
   if(G.opp==='pvp'){bs.pvp++;saveDB();scheduleSync();sfx.win();showResult({stars:null,time,attempts:null,title:T('pWins',{name:G.names[winner]})});return}
   bs.g++;bs.sh+=G.shots;bs.hi+=G.hits;bs[G.diff][0]++;if(winner===0){bs.w++;bs[G.diff][1]++}else bs.l++;saveDB();
   const stars=winner===0?(lost===0?3:2):0;
@@ -1331,7 +1342,7 @@ function studentDetail(k){const p=TDB.students[k];if(!p)return;const sm=summariz
     <div class="card"><b style="color:var(--red)">${B.l||0}</b><span>${T('d_losses')}</span></div><div class="card"><b>${B.sh||0}</b><span>${T('d_shots')}</span></div>
     <div class="card"><b>${B.hi||0}</b><span>${T('d_hits')}</span></div><div class="card"><b>${sm.acc==null?'—':sm.acc+'%'}</b><span>${T('c_acc')}</span></div>
     ${['e','m','h'].map(d=>`<div class="card"><b>${(B[d]||[0,0])[1]}/${(B[d]||[0,0])[0]}</b><span>🤖 ${T('d_'+d)}</span></div>`).join('')}
-    <div class="card"><b>${B.pvp||0}</b><span>${T('d_pvp')}</span></div></div>${battleHistHTML(p,sm)}
+    <div class="card"><b>${B.ow||0}/${B.og||0}</b><span>🌐 ${T('d_online')}</span></div><div class="card"><b>${B.pvp||0}</b><span>${T('d_pvp')}</span></div></div>${battleHistHTML(p,sm)}
    <div class="mbtns"><button class="btn ghost small" id="sd-del" style="color:var(--red)">🗑 ${T('deleteStudent')}</button></div>`;
   const b=modal(html,true);b.querySelector('#sd-x').onclick=closeModal;
   b.querySelector('#sd-del').onclick=()=>confirmBox(T('deleteStudent')+': '+p.n+'?',()=>{delete TDB.students[k];saveT();tResults()})}
@@ -1339,7 +1350,7 @@ function battleHistHTML(p,sm){let h='';const H=(p.H||[]).slice().reverse();
   if(Object.keys(sm.ty).length)h+=`<h3 style="font-size:1rem;margin:16px 0 8px">${T('d_ftypes')}</h3><div class="cards">${Object.entries(sm.ty).sort((a,b)=>b[1]-a[1]).map(([t,c])=>`<div class="card"><b>${c}</b><span>${T('ft_'+t)}</span></div>`).join('')}</div>`;
   if(!H.length)return h;
   h+=`<h3 style="font-size:1rem;margin:16px 0 8px">${T('d_hist')}</h3>`+H.map(g=>{const pv=g.k==='pvp';
-    const kind=pv?'👥 '+T('d_vs')+' '+esc(g.n2||''):/^b\d/.test(g.k)?T('campaign')+' '+levelNo(g.k):'🤖 '+T('d_'+g.k);
+    const kind=pv?'👥 '+T('d_vs')+' '+esc(g.n2||''):g.k==='online'?'🌐 '+T('d_vs')+' '+esc(g.n2||''):/^b\d/.test(g.k)?T('campaign')+' '+levelNo(g.k):'🤖 '+T('d_'+g.k);
     const res=g.w===0?`<span style="color:var(--grn)">${pv?esc(p.n)+' ✔':T('win')}</span>`:g.w===1?`<span style="color:var(--red)">${pv?esc(g.n2||'')+' ✔':T('lose')}</span>`:`<span class="muted">${T('d_unfinished')}</span>`;
     return `<details class="gh"><summary>${new Date(g.t).toLocaleString()} · ${kind} · ${res} · ${(g.s||[]).length} ${T('d_shots').toLowerCase()}</summary><div class="tscroll" style="margin-top:8px"><table class="t"><thead><tr><th>#</th>${pv?`<th>${T('player')}</th>`:''}<th>${T('soldier')}</th><th>${T('d_func')}</th><th>${T('d_type')}</th><th>${T('d_res')}</th><th>${T('d_bonus')}</th></tr></thead><tbody>
      ${(g.s||[]).map((x,i)=>`<tr><td>${i+1}</td>${pv?`<td>${x[0]===0?esc(p.n):esc(g.n2||'')}</td>`:''}<td>${x[1]||''}</td><td>${x[2]?`<span class="fx ${x[4]==='h'?'ok':'no'}">${esc(x[2])}</span>`:'—'}</td><td>${x[3]?T('ft_'+x[3]):''}</td><td>${T('res_'+x[4])}</td><td>${String(x[5]||'').replace(/S/g,'🛡').replace(/P/g,'💥')}</td></tr>`).join('')}</tbody></table></div></details>`}).join('');
@@ -1549,6 +1560,60 @@ const FB_RULES=`{
     }
   }
 }`;
+/* =================== ONLINE DUEL (two devices, via Firebase) =================== */
+const r4=v=>Math.round(v*1e4)/1e4;
+function duelDb(){const P=prof();return validDb((P&&P.room&&P.room.db)||LS.get('fg_lastdb','')||FB_DEFAULT)}
+function stateOf(B){return{a:B.soldiers.map(s=>s.alive?1:0),s:B.soldiers.map(s=>s.shield?1:0),h:B.holes.map(h=>[r4(h.x),r4(h.y),h.r]),
+  b:B.bonus.map(b=>[r4(b.x),r4(b.y),b.t]),p:B.pierce.map(v=>v?1:0)}}
+function applyState(B,st){if(!st)return;B.soldiers.forEach((s,i)=>{s.alive=!!(st.a&&st.a[i]);s.shield=!!(st.s&&st.s[i])});
+  B.holes=(st.h||[]).map(([x,y,r])=>({x,y,r}));B.bonus=(st.b||[]).map(([x,y,t])=>({x,y,t}));B.pierce=[!!(st.p&&st.p[0]),!!(st.p&&st.p[1])]}
+/* the final board after a shot, computed by the shooter and sent with it, so both phones end up identical */
+function finalState(sh,res){const B=G.B,C={soldiers:B.soldiers.map(s=>({...s})),obs:B.obs,holes:B.holes.slice(),bonus:B.bonus.slice(),pierce:B.pierce.slice()};
+  const ix=s=>B.soldiers.indexOf(s),me=C.soldiers[ix(sh)];
+  for(const b of res.bullets){for(const k of b.kills)C.soldiers[ix(k.s)].alive=false;if(b.shield)C.soldiers[ix(b.shield.s)].shield=false;
+    for(const q of b.bon){const i=C.bonus.indexOf(q.b);if(i>=0)C.bonus.splice(i,1);if(q.b.t==='S'){if(me.alive)me.shield=true}else C.pierce[sh.team]=true}
+    if(b.hole)C.holes.push(b.hole)}
+  const tn=G.turns+1;
+  if(tn%4===0&&C.bonus.length<2&&C.soldiers.some(s=>s.alive&&s.team===0)&&C.soldiers.some(s=>s.alive&&s.team===1)){const nb=placeBonus(C,mulberry32((G.seed|0)+tn));if(nb)C.bonus.push(nb)}
+  return stateOf(C)}
+async function duelCreate(){const db=duelDb();if(!db){toast(T('noServerStudent'));return}
+  const code=newRoomCode(),seed=Math.floor(Math.random()*1e9),nObs=3+Math.floor(Math.random()*4),P=prof(),tb=+(curTimes().b||0);
+  try{await FB.req(db,'rooms/'+code+'/meta','PUT',{type:'duel',seed,nObs,tb,host:{n:P.name,c:P.cls},state:'wait',created:Date.now()})}catch(e){toast(T('r_fail'));return}
+  const b=modal(`<h2 class="center">🌐 ${T('onlineBattle')}</h2><p class="center note" style="font-size:.95rem;margin-top:8px">${T('duelShare')}</p>
+   <div class="center" style="font-size:2.6rem;font-weight:900;letter-spacing:.2em;color:var(--grn);margin:12px 0">${code}</div>
+   <p class="center muted" style="font-weight:700">⏳ ${T('duelWait')}</p><div class="mbtns"><button class="btn ghost" id="dw-x">${T('back')}</button></div>`);
+  b.dataset.lock='1';
+  const es=FB.listen(db,'rooms/'+code+'/meta',m=>{if(m&&m.guest&&m.state==='play'){es.close();delete b.dataset.lock;closeModal();
+      startBattle({opp:'online',code,db,me:0,seed,nObs,tb,opName:m.guest.n})}});
+  b.querySelector('#dw-x').onclick=()=>{es.close();delete b.dataset.lock;closeModal();FB.req(db,'rooms/'+code+'/meta/state','PUT','closed').catch(()=>{})}}
+function duelJoinDialog(){const b=modal(`<h2 style="margin-bottom:12px">🌐 ${T('duelJoin')}</h2><label class="field">${T('duelCode')}
+    <input class="inp" id="dj-c" maxlength="8" autocomplete="off" style="text-transform:uppercase;letter-spacing:.2em;font-size:1.3rem"></label>
+   <div class="mbtns"><button class="btn ghost" id="dj-x">${T('back')}</button><button class="btn primary" id="dj-go">${T('join')}</button></div>`);
+  const i=b.querySelector('#dj-c');setTimeout(()=>i.focus(),50);b.querySelector('#dj-x').onclick=closeModal;
+  const go=async()=>{const code=i.value.trim().toUpperCase(),db=duelDb();if(!db){toast(T('noServerStudent'));return}
+    if(!/^[A-Z0-9]{6,8}$/.test(code)){toast(T('duelNotFound'));return}
+    let m;try{m=await FB.req(db,'rooms/'+code+'/meta')}catch(e){toast(T('r_fail'));return}
+    if(!m||m.type!=='duel'||m.state!=='wait'||m.guest){toast(T('duelNotFound'));return}
+    const P=prof();try{await FB.req(db,'rooms/'+code+'/meta','PATCH',{guest:{n:P.name,c:P.cls},state:'play'})}catch(e){toast(T('r_fail'));return}
+    closeModal();startBattle({opp:'online',code,db,me:1,seed:m.seed,nObs:m.nObs,tb:m.tb||0,opName:m.host&&m.host.n||'?'})};
+  b.querySelector('#dj-go').onclick=go;i.addEventListener('keydown',e=>{if(e.key==='Enter')go()})}
+function duelSend(i,data){FB.req(G.cfg.db,'rooms/'+G.cfg.code+'/shots/'+i,'PUT',data).catch(()=>{toast(T('r_fail'))})}
+function duelListen(){const g=G;g.es=FB.listen(g.cfg.db,'rooms/'+g.cfg.code,tree=>{if(G!==g||g.closed)return;
+    const m=tree&&tree.meta||{};
+    if(m.left!=null&&m.left!==g.me&&!g.done){g.done=true;sfx.lose();saveBattleHist(-1);
+      const b=modal(`<h2 class="center">🌐 ${T('oppLeft')}</h2><div class="mbtns"><button class="btn primary" id="ol-ok">☰ ${T('menu')}</button></div>`);
+      b.dataset.lock='1';b.querySelector('#ol-ok').onclick=()=>{delete b.dataset.lock;closeModal();stopGame();renderBattleMenu()};return}
+    const sh=tree&&tree.shots;if(!sh)return;
+    g.remote=Array.isArray(sh)?sh:Object.keys(sh).sort((a,b)=>a-b).reduce((o,k)=>{o[+k]=sh[k];return o},[]);duelPump()})}
+function duelPump(){const g=G;if(!g||g.opp!=='online'||g.busy||g.done||!g.remote)return;const s=g.remote[g.shotN];if(!s)return;
+  g.shotN++;if(s.p===g.me)return duelPump();
+  if(s.to){setMsg('⏳ '+T('timeUpB'),'info');nextTurn();return}
+  const sh=g.B.soldiers.find(x=>x.team===s.p&&x.idx===s.sol&&x.alive)||shooter();g.sel[s.p]=sh;teamsLine();
+  let f;try{f=compile(s.f)}catch(e){f=()=>0}
+  const res=simulate(f,sh,g.B,g.B.pierce[sh.team]);if(g.B.pierce[sh.team])g.B.pierce[sh.team]=false;
+  $('#g-in').value=s.f;setMsg(T('oppShot',{name:g.names[s.p],f:s.f}),'info');
+  if(res.err){applyState(g.B,s.st);nextTurn();return}
+  launch(sh,res,s.f,f,s.st)}
 /* =================== BOOT =================== */
 document.documentElement.lang=LANG;
 function afterProfile(){const P=prof();if(ROOM_ES){ROOM_ES.close();ROOM_ES=null}ROOM_META=null;
